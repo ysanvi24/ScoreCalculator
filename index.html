@@ -1,0 +1,121 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #fdf6e3, #fce8d5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .complete {
+      background-color: white;
+      padding: 30px 40px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      text-align: center;
+      max-width: 400px;
+      width: 90%;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .winner {
+      color: green;
+      font-weight: bold;
+    }
+
+    .loser {
+      color: red;
+      font-weight: bold;
+    }
+
+    #selects {
+      font-size: 1rem;
+      margin-right: 10px;
+    }
+
+    #playfor {
+      font-size: 1rem;
+      padding: 5px 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      margin-bottom: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 10px 5px;
+      background: #007BFF;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+      transform: scale(1.05);
+    }
+
+    button:active {
+      transform: scale(0.98);
+    }
+
+    #reset {
+      background-color: #B0CE88;
+    }
+
+    #reset:hover {
+      background-color: #93b35f;
+    }
+
+    @media (max-width: 500px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      button {
+        width: 100%;
+        margin: 5px 0;
+      }
+
+      #playfor {
+        width: 100%;
+      }
+    }
+  </style>
+    </head>
+    <body>
+        <div class="complete">
+        <h1><span id="player1">0</span> to  <span id="player2">0</span> </h1>
+        <span id="selects">Please select the maximum score: </span><select name="" id="playfor">
+            
+            <option value="0">0</option>
+            <option value="5">5</option>
+            <option value="7">7</option>
+            <option value="11">11</option>
+            <option value="15">15</option>
+            <option value="21">21</option>
+        </select>
+        <br>
+        <button id="player1btn">+1 Player 1</button>
+        
+        <button id="player2btn">+1 Player 2</button>
+        <button id="reset">Reset Score</button>
+        </div>
+        <script src="app.js"></script>
+    </body>
+    </html>
